@@ -1,0 +1,21 @@
+/* การเคลื่อนไหวของรูปภาพสินค้า */
+.product-img {
+    transition: transform 0.5s ease;
+}
+.product-card:hover .product-img {
+    transform: scale(1.05);
+}
+
+/* เอฟเฟกต์ปุ่มกด */
+.btn-add:active {
+    transform: scale(0.95);
+}
+
+/* Animation ตัวเลขเด้ง */
+@keyframes bounce-short {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+}
+.animate-bounce-short {
+    animation: bounce-short 0.3s ease-in-out;
+}
